@@ -15,7 +15,7 @@ To run the code, you need:
 
 1. Clone this repository:
    ```sh
-   git clone https://github.com/lucas-wittich/72.27-SIA
+   git clone https://github.com/lucas-wittich/heuristic-search-sokoban
    cd 72.27-SIA/TP1/Sokoban
    ```
 
