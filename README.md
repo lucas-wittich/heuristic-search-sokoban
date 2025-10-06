@@ -1,16 +1,15 @@
-# README - Practical Assignment 1 (TP1)
+# Sokoban — Heuristic Search (DFS, BFS, Greedy, A*)
 
-## Artificial Intelligence Systems - ITBA
-
-Implementation of a **Sokoban** game in Python with different search algorithms:
-
+Implementation of a **Sokoban** solver and playable game in Python with:
 - Uninformed search: **DFS**, **BFS**
-- Informed search: **Greedy**, **A\*** with two different heuristics
+- Informed search: **Greedy**, **A\*** (admissible heuristics: Manhattan, Misplaced)
+- (Optional) deadlock checks to cut useless expansions
 
+-- 
 ## Requirements
 
 To run the code, you need:
-- Python >= 3.10
+- Python ≥ 3.10
 
 ## Execution
 
@@ -30,7 +29,7 @@ To run the code, you need:
    Play Sokoban manually using the **W A S D** keys
    Optional: Select a difficulty (easy, medium, hard)
    ```sh
-   python sokoban.py --difficulty <desired-difficulty>
+   python sokoban.py --difficulty <desired-difficulty> 
    ```
 
    - [`dfs.py`](Sokoban/dfs.py)  
@@ -55,13 +54,7 @@ To run the code, you need:
 ## Notes
 
 - The game uses **three fixed boards**.
-
-
-## Authors
-- Mona Helness
-- Lilian Michalak
-- Camilla Adriazola Johannessen
-- Lukas Wittich
+- Deadlock pruning can dramatically reduce expansions on certain layouts.
 
 ---
 
